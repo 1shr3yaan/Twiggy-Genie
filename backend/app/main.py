@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
@@ -27,6 +28,23 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
+    origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+frontend_origin = os.getenv("FRONTEND_ORIGIN")
+
+if frontend_origin:
+    origins.append(frontend_origin.rstrip("/"))
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allow_headers=["Authorization", "Content-Type"],
+)
     title="Twiggy Commerce API",
     description="Commerce infrastructure powering Genie.",
     version="0.3.0",
