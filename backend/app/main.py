@@ -1,7 +1,8 @@
 import os
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from contextlib import asynccontextmanager
 
 from app.database import Base, engine
 from app.models import Restaurant, Dish, User
@@ -34,6 +35,9 @@ app = FastAPI(
     lifespan=lifespan
 )
 
+
+# CORS configuration
+
 origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
@@ -44,6 +48,7 @@ frontend_origin = os.getenv("FRONTEND_ORIGIN")
 if frontend_origin:
     origins.append(frontend_origin.rstrip("/"))
 
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
@@ -52,8 +57,19 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
+# Commerce and authentication routes
+
+app.include_router(auth_router)
+app.include_router(restaurant_router)
+app.include_router(cart_router)
+app.include_router(order_router)
+app.include_router(chat_router)
+
+
 @app.get("/")
 def root():
+
     return {
         "service": "Twiggy Commerce",
         "status": "online",
@@ -62,5 +78,7 @@ def root():
         "version": "0.3.0"
     }
 
+
+# Mount MCP after the REST API routes.
 
 app.mount("/", mcp_app)
