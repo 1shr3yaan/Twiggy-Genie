@@ -1,0 +1,166 @@
+.order-tracker {
+  position: relative;
+  overflow: hidden;
+  margin-top: 24px;
+  padding: clamp(20px, 4vw, 44px);
+  border-radius: 14px;
+  background: #f6efe3;
+  color: #111;
+  box-shadow: 7px 7px 0 #ff651e;
+}
+
+.tracker-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.tracker-label {
+  color: #69645c;
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.tracker-heading h2 {
+  font-size: clamp(36px, 5vw, 76px);
+  line-height: 0.94;
+  letter-spacing: -0.075em;
+  margin: 10px 0;
+}
+
+.tracker-refresh {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #111;
+  color: #f6efe3;
+  cursor: pointer;
+}
+
+.tracker-refresh:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.tracker-id {
+  font-family: monospace;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+  color: #69645c;
+}
+
+.delivery-scene {
+  position: relative;
+  height: 210px;
+  display: grid;
+  place-items: center;
+  perspective: 900px;
+}
+
+.delivery-orbit {
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid #ff651e70;
+  border-radius: 50%;
+  transform: rotateX(65deg);
+}
+
+.delivery-bike {
+  position: relative;
+  z-index: 2;
+  color: #ff651e;
+  filter: drop-shadow(5px 12px 0 #d5b299);
+  animation: delivery-float 3s ease-in-out infinite;
+}
+
+.delivery-shadow {
+  position: absolute;
+  bottom: 35px;
+  width: 135px;
+  height: 15px;
+  background: #1112;
+  filter: blur(8px);
+  border-radius: 50%;
+}
+
+.tracker-progress {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tracker-stage {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.stage-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ded8cd;
+}
+
+.tracker-stage.completed .stage-icon {
+  background: #111;
+  color: #fff;
+}
+
+.tracker-stage.active .stage-icon {
+  background: #ff651e;
+  color: #111;
+  box-shadow: 0 0 0 6px #ff651e22;
+}
+
+.tracker-stage.pending {
+  opacity: 0.5;
+}
+
+.tracker-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  margin-top: 30px;
+  border-top: 1px solid #1112;
+  font-family: monospace;
+}
+
+@keyframes delivery-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .tracker-progress {
+    grid-template-columns: 1fr;
+  }
+
+  .tracker-stage {
+    grid-template-columns: 48px 1fr;
+    align-items: center;
+    justify-items: start;
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .delivery-bike {
+    animation: none;
+  }
+}

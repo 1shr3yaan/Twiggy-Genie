@@ -1,0 +1,45 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f2efe6;
+  background: #0b0b09;
+  font-synthesis: none;
+
+  --background: #0b0b09;
+  --flame: #ed602b;
+  --saffron: #f4c37d;
+  --ivory: #f2efe6;
+  --muted: #a09d96;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--flame);
+  color: #0b0b09;
+}

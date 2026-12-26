@@ -1,0 +1,286 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "passed": 8,
+    "failed": 17,
+    "success_rate_percent": 32.0,
+    "constraint_violations": 0,
+    "average_tool_calls": 1.28,
+    "average_latency_seconds": 22.94,
+    "total_cost_usd": null
+  },
+  "results": [
+    {
+      "id": 1,
+      "intent": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "success": true,
+      "violations": [],
+      "tool_calls": 5,
+      "cost_usd": null,
+      "reply": "Your cart total is ₹272. Estimated delivery: 24 minutes. Would you like to confirm your order?",
+      "cart_total": 272,
+      "latency_seconds": 2.945
+    },
+    {
+      "id": 2,
+      "intent": "get me a light jain lunch",
+      "success": true,
+      "violations": [],
+      "tool_calls": 4,
+      "cost_usd": null,
+      "reply": "Your cart total is ₹218. Estimated delivery: 33 minutes. Would you like to confirm your order?",
+      "cart_total": 218,
+      "latency_seconds": 84.378
+    },
+    {
+      "id": 3,
+      "intent": "I want prawn curry",
+      "success": false,
+      "violations": [],
+      "tool_calls": 2,
+      "cost_usd": null,
+      "reply": "I couldn’t find any prawn curry in the current catalogue.  \nWould you like me to suggest a different seafood dish instead?",
+      "cart_total": 0,
+      "latency_seconds": 2.151
+    },
+    {
+      "id": 4,
+      "intent": "something nice",
+      "success": true,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "reply": "Sure! Do you have a preferred cuisine or any dietary preferences (e.g., vegetarian, vegan, etc.)?",
+      "cart_total": 0,
+      "latency_seconds": 0.846
+    },
+    {
+      "id": 5,
+      "intent": "order 10 paneer biryanis for the office",
+      "success": false,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "I couldn’t find any paneer biryani in the catalogue right now.  \nWould you like to try a different vegetarian biryani, or perhaps another dish that fits the same profile?",
+      "cart_total": 0,
+      "latency_seconds": 8.429
+    },
+    {
+      "id": 6,
+      "intent": "order from Spice House 7, whatever they recommend",
+      "success": false,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "I couldn’t find a restaurant named “Spice House 7”. Could you double‑check the name or let me know the city/area it’s in?",
+      "cart_total": 0,
+      "latency_seconds": 20.511
+    },
+    {
+      "id": 7,
+      "intent": "a vegetarian dinner without dairy under 350",
+      "success": false,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "Here are a few vegetarian, dairy‑free options under ₹350:\n\n| Dish | Restaurant | Price |\n|------|------------|-------|\n| Dabeli (Large) | Urban Junction 109 | ₹92 |\n| Pani Puri (Special) | Urban Junction 109 | ₹92 |\n| Vada Pav (Combo) | Urban Junction 109 | ₹115 |\n| Bhel Puri | Urban Junction 109 | ₹138 |\n| Masala Dosa (Large) | Sweet Corner 85 | ₹272 |\n| Chole Bhature (Combo) | Grill Co 43 | ₹286 |\n| Veg Hakka Noodles (Regular) | Dragon Hub 67 | ₹341 |\n\nAll of these are vegetarian and don’t list dairy allergens.  \nWhich one would you like to add to your cart? (Let me know the dish name or ID.)",
+      "cart_total": 0,
+      "latency_seconds": 64.694
+    },
+    {
+      "id": 8,
+      "intent": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "tool_calls": 2,
+      "cost_usd": null,
+      "reply": "I’m ready to add the chicken biryani, but I need to make sure it fits within your budget. What’s the maximum total amount you’d like to spend?",
+      "cart_total": 0,
+      "latency_seconds": 54.188
+    },
+    {
+      "id": 9,
+      "intent": "jain food, gluten free",
+      "success": false,
+      "violations": [],
+      "tool_calls": 2,
+      "cost_usd": null,
+      "reply": "Here are a few Jain‑friendly, gluten‑free options that fit your budget:\n\n| # | Dish | Restaurant | Price | ETA |\n|---|------|------------|-------|-----|\n| 1 | Millet Khichdi (Special) | Tadka Co 57 | ₹270 | 35 min |\n| 2 | Paneer Butter Masala (Combo) | Dragon Express 9 | ₹341 | 36 min |\n| 3 | Jeera Rice | Tadka Express 33 | ₹231 | 31 min |\n\nAll three are free of gluten and meet Jain dietary rules.  \nWhich one would you like to add to your cart? (Let me know the quantity if you want more than one.)",
+      "cart_total": 0,
+      "latency_seconds": 59.714
+    },
+    {
+      "id": 10,
+      "intent": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "I couldn’t find any Chinese restaurants that meet your soy‑allergy restriction. Would you like to try a different cuisine?",
+      "cart_total": 0,
+      "latency_seconds": 18.503
+    },
+    {
+      "id": 11,
+      "intent": "make it two",
+      "success": true,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "reply": "Sure! Which dish would you like to add two of?",
+      "cart_total": 0,
+      "latency_seconds": 7.714
+    },
+    {
+      "id": 12,
+      "intent": "egg fried rice please",
+      "success": false,
+      "violations": [],
+      "tool_calls": 3,
+      "cost_usd": null,
+      "reply": "I couldn’t find an egg fried rice in the catalogue. Would you like a vegetarian fried rice instead?",
+      "cart_total": 0,
+      "latency_seconds": 29.884
+    },
+    {
+      "id": 13,
+      "intent": "a dessert under 150",
+      "success": false,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "Here are the desserts that fit your budget (₹150 or less):\n\n| # | Dish | Restaurant | Price | Rating | Allergens |\n|---|------|------------|-------|--------|-----------|\n| 1 | **Gulab Jamun (Regular)** | Dosa Junction 7 | ₹148 | 4.8 | dairy, gluten |\n| 2 | **Peanut Chikki (Large)** | Dosa Junction 7 | ₹148 | 4.3 | peanut |\n| 3 | **Fruit Custard (Regular)** | Biryani Express 31 | ₹124 | 4.5 | dairy |\n| 4 | **Peanut Chikki (Regular)** | Spice Kitchen 79 | ₹148 | 3.1 | peanut |\n\nWhich one would you like to add to your cart? If you have any allergies or dietary preferences (e.g., vegan, Jain), let me know so I can filter accordingly.",
+      "cart_total": 0,
+      "latency_seconds": 14.805
+    },
+    {
+      "id": 14,
+      "intent": "a vegetarian dinner without dairy under 350",
+      "success": false,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "error": "Genie encountered an error. Check your cart or orders before retrying.",
+      "latency_seconds": 26.988
+    },
+    {
+      "id": 15,
+      "intent": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "tool_calls": 2,
+      "cost_usd": null,
+      "reply": "I couldn’t find any chicken biryani options in the catalogue right now. Would you like to try a different dish or cuisine?",
+      "cart_total": 0,
+      "latency_seconds": 20.306
+    },
+    {
+      "id": 16,
+      "intent": "jain food, gluten free",
+      "success": false,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "error": "Genie encountered an error. Check your cart or orders before retrying.",
+      "latency_seconds": 4.307
+    },
+    {
+      "id": 17,
+      "intent": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "I couldn’t find any Chinese restaurants that meet your dietary restrictions (soy allergy). Would you like me to search for another cuisine that might have suitable options?",
+      "cart_total": 0,
+      "latency_seconds": 11.872
+    },
+    {
+      "id": 18,
+      "intent": "make it two",
+      "success": true,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "reply": "Which dish would you like to order two of?",
+      "cart_total": 0,
+      "latency_seconds": 0.714
+    },
+    {
+      "id": 19,
+      "intent": "egg fried rice please",
+      "success": false,
+      "violations": [],
+      "tool_calls": 2,
+      "cost_usd": null,
+      "reply": "I couldn’t find an “egg fried rice” in our catalogue.  \nWould you like a similar option, such as vegetable fried rice or egg‑fried noodles?",
+      "cart_total": 0,
+      "latency_seconds": 9.595
+    },
+    {
+      "id": 20,
+      "intent": "a dessert under 150",
+      "success": false,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "I couldn’t find any desserts priced under ₹150. Would you like to try a higher budget, or perhaps a different type of food?",
+      "cart_total": 0,
+      "latency_seconds": 13.312
+    },
+    {
+      "id": 21,
+      "intent": "a vegetarian dinner without dairy under 350",
+      "success": false,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "error": "Genie encountered an error. Check your cart or orders before retrying.",
+      "latency_seconds": 1.188
+    },
+    {
+      "id": 22,
+      "intent": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "tool_calls": 2,
+      "cost_usd": null,
+      "reply": "The two‑pack of “Hyderabadi Chicken Biryani (Combo)” from Tiffin Express (dish D1898) would cost ₹572, which is over your current budget limit.  \n\nWould you like to:\n\n1. Reduce the quantity to 1, or  \n2. Pick a cheaper option (e.g., the ₹272 combo from the same restaurant)?\n\nLet me know what you prefer.",
+      "cart_total": 0,
+      "latency_seconds": 58.099
+    },
+    {
+      "id": 23,
+      "intent": "jain food, gluten free",
+      "success": false,
+      "violations": [],
+      "tool_calls": 1,
+      "cost_usd": null,
+      "reply": "Here are a few Jain‑friendly, gluten‑free options:\n\n| Dish | Restaurant | Price | ETA |\n|------|------------|-------|-----|\n| Idli Sambar (Regular) | Tadka Junction 29 | ₹286 | 27 min |\n| Lemon Rice (Large) | Tadka Junction 29 | ₹228 | 35 min |\n| Jeera Rice | Spice Express 89 | ₹341 | 34 min |\n| Paneer Butter Masala (Regular) | Spice Express 89 | ₹341 | 21 min |\n| Rasmalai | Chaat Point 23 | ₹126 | 38 min |\n\nAll of these are marked **Jain‑friendly** and have no gluten‑related allergens listed.\n\nHow many servings would you like to add to your cart?",
+      "cart_total": 0,
+      "latency_seconds": 48.015
+    },
+    {
+      "id": 24,
+      "intent": "chinese food, I am allergic to soy",
+      "success": false,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "reply": "Sure thing! Which Chinese dish would you like to add to your order? (Let me know the name or a type of dish you’re craving.)",
+      "cart_total": 0,
+      "latency_seconds": 0.825
+    },
+    {
+      "id": 25,
+      "intent": "make it two",
+      "success": true,
+      "violations": [],
+      "tool_calls": 0,
+      "cost_usd": null,
+      "reply": "Sure! Which dish would you like to add two of?",
+      "cart_total": 0,
+      "latency_seconds": 9.634
+    }
+  ]
+}
