@@ -1,5 +1,6 @@
 import os
-
+from urllib.parse import urlsplit
+from mcp.server.transport_security import TransportSecuritySettings
 from typing import Annotated
 from pydantic import Field
 
@@ -41,16 +42,47 @@ BASE_URL = os.getenv(
 ).rstrip("/")
 
 
+public_host = urlsplit(BASE_URL).netloc
+
+allowed_origins = [
+    BASE_URL,
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:6274",
+    "http://127.0.0.1:6274",
+]
+
+frontend_origin = os.getenv("FRONTEND_ORIGIN")
+
+if frontend_origin:
+    allowed_origins.append(frontend_origin.rstrip("/"))
+
+
 mcp = FastMCP(
     name="Twiggy Commerce",
     instructions="Safe and personalized food ordering.",
     stateless_http=True,
     json_response=True,
     token_verifier=TwiggyTokenVerifier(),
+
     auth=AuthSettings(
         issuer_url=BASE_URL,
-        resource_server_url=f"{BASE_URL}/mcp",
+        resource_server_url=f"{BASE_URL}/mcp"
     ),
+
+    transport_security=TransportSecuritySettings(
+        enable_dns_rebinding_protection=True,
+
+        allowed_hosts=[
+            "localhost",
+            "localhost:*",
+            "127.0.0.1",
+            "127.0.0.1:*",
+            public_host,
+        ],
+
+        allowed_origins=allowed_origins
+    )
 )
 
 
