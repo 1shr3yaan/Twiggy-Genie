@@ -2,7 +2,7 @@
 
 | Service | Link |
 |---|---|
-| Frontend | YOUR_VERCEL_URL |
+| Frontend | https://twiggy-genie-ecru-ten.vercel.app/ |
 | Commerce API | https://twiggy-genie-r71t.onrender.com |
 | API Documentation | https://twiggy-genie-r71t.onrender.com/docs |
 | MCP Server | https://twiggy-genie-r71t.onrender.com/mcp |
