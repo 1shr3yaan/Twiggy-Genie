@@ -54,8 +54,8 @@ and the public MCP endpoint.
 - Order tracking currently supports manual status refresh.
 - Some evaluation intents reference unavailable catalogue
   items, such as paneer biryani in Pune.
-
-  ##Screenshots
+  
+ ## Screenshots
 
   screenshots/
 ├── landing-page.png
